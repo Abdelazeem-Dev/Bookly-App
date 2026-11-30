@@ -1,9 +1,9 @@
-import 'package:bookly_app/featuer/home/data/presentation/view/book_details_view.dart';
-import 'package:bookly_app/featuer/home/data/presentation/view/home_view.dart';
+
 import 'package:bookly_app/featuer/splach/view_model/view/splash_view.dart';
 import 'package:go_router/go_router.dart';
-
-import '../../featuer/searh/data/presentation/view/search_view.dart';
+ import '../../featuer/home/presentation/view/book_details_view.dart';
+import '../../featuer/home/presentation/view/home_view.dart';
+import '../../featuer/searh/presentation/view/search_view.dart';
 
 abstract class AppRouter {
   static final kHomeView = '/HomeView';

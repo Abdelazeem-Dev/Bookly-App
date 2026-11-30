@@ -1,5 +1,6 @@
-import 'package:bookly_app/featuer/home/data/presentation/view/widget/custom_book_image.dart';
-import 'package:flutter/material.dart';
+ import 'package:flutter/material.dart';
+
+import 'custom_book_image.dart';
 
 class FeatureListViewBuilder extends StatelessWidget {
   const FeatureListViewBuilder({super.key  });

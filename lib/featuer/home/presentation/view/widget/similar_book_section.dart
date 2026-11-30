@@ -1,4 +1,4 @@
-import 'package:bookly_app/featuer/home/data/presentation/view/widget/similar_books_list_view.dart';
+ import 'package:bookly_app/featuer/home/presentation/view/widget/similar_books_list_view.dart';
 import 'package:flutter/material.dart';
 
 import '../../../../../../core/utils/styles.dart';

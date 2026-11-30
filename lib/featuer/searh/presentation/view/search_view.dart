@@ -1,4 +1,4 @@
-import 'package:bookly_app/featuer/searh/data/presentation/view/widget/search_view_body.dart';
+ import 'package:bookly_app/featuer/searh/presentation/view/widget/search_view_body.dart';
 import 'package:flutter/material.dart';
 
 class SearchView extends StatelessWidget {

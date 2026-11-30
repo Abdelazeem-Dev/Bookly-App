@@ -1,4 +1,4 @@
-import 'package:bookly_app/featuer/home/data/presentation/view/widget/home_view_body.dart';
+ import 'package:bookly_app/featuer/home/presentation/view/widget/home_view_body.dart';
 import 'package:flutter/material.dart';
 
 class HomeView extends StatelessWidget {
